@@ -79,7 +79,7 @@ if command -v python >/dev/null; then
   }
 fi
 
-if [[ "$(grep -i '^ID=' /etc/os-release)" == "ubuntu" ]]; then
+if [[ "$(grep -i '^ID=' /etc/os-release)" == 'ID=ubuntu' ]]; then
   function apt-find() {
     apt search --names-only "${@:2}" "^$1\$"
   }

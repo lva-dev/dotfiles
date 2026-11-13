@@ -1,86 +1,41 @@
 {
-	/////// Basic navigation ///////
-	// These bindings are also present in all Windows Notepad-like textinputs, e.g. HTML textarea, often referred to as Common User Access (CUA)
-	
-	"CtrlUp": "ScrollUp",
-	"CtrlDown": "ScrollDown",
-	"CtrlLeft": "WordLeft",
-	"CtrlRight": "WordRight",
-	"CtrlShiftEnd": "SelectToEnd",
-	"CtrlShiftHome": "SelectToStart",
-	"CtrlShiftLeft": "SelectWordLeft",
-	"CtrlShiftRight": "SelectWordRight",
-	"ShiftPageDown": "SelectPageDown",
-	"ShiftPageUp": "SelectPageUp",
-	
-	/////// Visual Studio Code-specific keybindings ///////
-
-	// expandLineSelection
-	"Ctrl-l": "SelectLine",
-	
-	// editor.action.jumpToBracket
-	"CtrlShiftBackspace": "JumpToMatchingBrace",
-	
-	// editor.action.addSelectionToNextFindMatch
-	"Ctrl-d": "SpawnMultiCursor",
-	// cursorUndo
-	"Ctrl-u": "RemoveMultiCursor",
-	// editor.action.moveSelectionToNextFindMatch
-	"<Ctrl-k><Ctrl-d>": "SkipMultiCursor",
-	// cancelSelection
-	"ShiftEscape": "RemoveAllMultiCursors",
-	// editor.action.insertCursorBelow
-	"CtrlShiftDown": "SpawnMultiCursorDown",
-	// editor.action.insertCursorAgove
-	"CtrlShiftUp": "SpawnMultiCursorUp",
-	
-	// editor.action.nextMatchFindAction
-	"F3": "FindNext",
-	// editor.action.previousMatchFindAction
-	"ShiftF3": "FindPrevious",
-
-	// workbench.action.gotoLine
-	"Ctrl-g": "command-edit:goto ",
-
-	// Move autocompletion from tab to ctrl+space
-	"Tab": "IndentSelection|InsertTab",
-	"CtrlSpace": "Autocomplete",	
-	
-	// The bindings from the next block are often overwritten by the terminal emulator itself.
-	// workbench.action.files.newUntitledFile
-	"Ctrl-n": "AddTab",
-	// workbench.action.nextEditor
-	"CtrlPageDown": "NextTab",
-	// workbench.action.previousEditor
-	"CtrlPageUp": "PreviousTab",
-	// workbench.action.closeWindow
-	"Ctrl-w": "Quit",
-	// workbench.action.quit
-	"Ctrl-q": "QuitAll",
-	// workbench.action.showCommands
-	// "CtrlShiftP"
-	"\u001b[112;6u": "CommandMode",
-
-	// workbench.action.files.saveAs
-	// "CtrlShift-s"
-	"\u001b[115;6u": "SaveAs",
-	
-	// Function comes from a (default enabled) plugin.
-	// editor.action.commentLine
-	"Ctrl-/": "lua:comment.comment",
-
-	// editor.action.deleteLines
-	// "CtrlShift-k"
-	"\u001b[107;6u": "DeleteLine",
-	// Not documented in vscode but de facto keybinding shift+del (?)
-	// editor.action.clipboardCutAction
-	"ShiftDelete": "CutLine",
-	// deleteWordLeft
-	"CtrlBackspace": "DeleteWordLeft",
-	"OldBackspace": "DeleteWordLeft",
-	// deleteWordRight
-	"CtrlDelete": "DeleteWordRight",
-
-	// editor.action.copyLinesDownAction
-	"CtrlShiftAltDown": "DuplicateLine"
+    "\u001b[107;6u": "DeleteLine",
+    "\u001b[112;6u": "CommandMode",
+    "\u001b[115;6u": "SaveAs",
+    "\u003cCtrl-k\u003e\u003cCtrl-d\u003e": "SkipMultiCursor",
+    "Alt-/": "lua:comment.comment",
+    "Ctrl-/": "lua:comment.comment",
+    "Ctrl-d": "SpawnMultiCursor",
+    "Ctrl-g": "command-edit:goto ",
+    "Ctrl-l": "SelectLine",
+    "Ctrl-n": "AddTab",
+    "Ctrl-q": "QuitAll",
+    "Ctrl-u": "RemoveMultiCursor",
+    "Ctrl-w": "Quit",
+    "CtrlBackspace": "DeleteWordLeft",
+    "CtrlDelete": "DeleteWordRight",
+    "CtrlDown": "ScrollDown",
+    "CtrlLeft": "WordLeft",
+    "CtrlPageDown": "NextTab",
+    "CtrlPageUp": "PreviousTab",
+    "CtrlRight": "WordRight",
+    "CtrlShiftAltDown": "DuplicateLine",
+    "CtrlShiftBackspace": "JumpToMatchingBrace",
+    "CtrlShiftDown": "SpawnMultiCursorDown",
+    "CtrlShiftEnd": "SelectToEnd",
+    "CtrlShiftHome": "SelectToStart",
+    "CtrlShiftLeft": "SelectWordLeft",
+    "CtrlShiftRight": "SelectWordRight",
+    "CtrlShiftUp": "SpawnMultiCursorUp",
+    "CtrlSpace": "Autocomplete",
+    "CtrlUnderscore": "lua:comment.comment",
+    "CtrlUp": "ScrollUp",
+    "F3": "FindNext",
+    "OldBackspace": "DeleteWordLeft",
+    "ShiftDelete": "CutLine",
+    "ShiftEscape": "RemoveAllMultiCursors",
+    "ShiftF3": "FindPrevious",
+    "ShiftPageDown": "SelectPageDown",
+    "ShiftPageUp": "SelectPageUp",
+    "Tab": "IndentSelection|InsertTab"
 }

@@ -1,5 +1,5 @@
-Completion:
-  ArgumentLists: OpenDelimiter
+# Completion:
+#   ArgumentLists: OpenDelimiter
 
 CompileFlags:
   Add: [-Wall, -Wextra, -pedantic]
