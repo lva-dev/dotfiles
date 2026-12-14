@@ -56,8 +56,13 @@ function list-path() {
 }
 
 if command -v fzf >/dev/null; then
-  . "$HOME/scripts/fzf-history.sh"
-  alias hzh=fzf-history
+  if [[ -x "Scripts/fzf-history.sh" ]]; then
+    . 'Scripts/fzf-history.sh'  
+    alias hzh=fzf-history
+  elif [[ -x "scripts/fzf-history.sh" ]]; then
+    . 'scripts/fzf-history.sh'
+    alias hzh=fzf-history
+  fi
 fi
 
 if command -v trash >/dev/null; then 
